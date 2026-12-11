@@ -1,0 +1,14 @@
+# 大文件不进仓库，走 Release
+*.blend
+*.blend1
+*.psd
+*.rar
+*.7z
+*.zip
+
+# 系统/编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
