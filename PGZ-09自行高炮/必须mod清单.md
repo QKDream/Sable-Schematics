@@ -15,7 +15,7 @@
 |---|---|---|
 | Mianbao's NewModernWarfare | 武器与弹药 | 无炮可用 |
 | Create: Fire Control | 火控与瞄准 | 无法瞄准 |
-| Sable | 子系统 / 蓝图加载 |  blueprint 无法加载 |
+| Sable | 子系统 / 蓝图加载 | blueprint 无法加载 |
 | Sable Photomancy | 光学/影像相关 | 观瞄不可用 |
 | tracks+ | 履带 | 车体不可行驶 |
 | 方块建模 · Yuushya modelling | 外观建模块 | 外形残缺 |
@@ -28,6 +28,15 @@
 | Create-Big-cannon-Artillery-Powered-Space-Program | 火炮扩展 | 部分机制缺失 |
 
 > 只装“基础功能”可以开动与瞄准；装齐“完全功能”才有完整射击表现。
+
+## 涂装变体额外需要
+
+只有「丰见琴里」涂装变体需要，原型 `载具蓝图.nbt` 不需要：
+
+| 模组 | 用途 | 缺失后果 |
+|---|---|---|
+| Create: Fire Control — Fire Control Eye | 贴图通道 | 贴图无法写入车体 |
+| 拾光定影 / Exposure | 上传图片并投影到车体表面 | 无法完成涂装 |
 
 ## 端口与接口
 
