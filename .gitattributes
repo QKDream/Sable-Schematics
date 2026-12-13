@@ -4,3 +4,4 @@
 # 图片二进制
 *.png binary
 *.jpg binary
+*.webp binary
